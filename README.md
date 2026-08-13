@@ -1,7 +1,5 @@
 <div align="center">
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=visitors&logo=github)
-
 # Hi, I'm Masih 👋
 
 ### Full-Stack Developer | Software Engineering Enthusiast
@@ -18,11 +16,15 @@ Building modern, secure and scalable web applications with
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 **About Me**
 
-I'm a full-stack developer focused on building practical applications with clean architecture, secure authentication, relational databases, and modern frontend technologies.
+I'm a Junior Software Engineer with a background in electrical engineering and more than a decade of professional experience in system analysis, technical problem-solving and data analysis.
 
-I enjoy working across the complete application stack — from responsive user interfaces and state management to APIs, authentication, database design, and server-side logic.
+Today, I focus on building end-to-end web applications, secure APIs, authentication, databases and backend architecture.
+
+My engineering and mathematical background gives me a strong foundation for understanding complex algorithms, system design and analytical problem-solving.
+
+---
 
 Some areas I particularly enjoy working with:
 
@@ -34,10 +36,6 @@ Some areas I particularly enjoy working with:
 - 🧠 State management and client-side caching
 - 🤖 AI-powered application features
 - 🐍 Python backend development
-
----
-
-## 🛠️ Tech Stack
 
 ### Languages
 
@@ -69,5 +67,47 @@ Some areas I particularly enjoy working with:
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
+
+# 🎓 Education & Training
+
+### **Electrical Engineering**
+
+### **M.Sc. & B.Sc. in Electrical Engineering — Shiraz University**
+
+Strong academic background in mathematics, system analysis, probability, analytical modeling and engineering problem-solving.
+
+### **Ph.D. in Electrical Engineering — Shiraz University**  
+`2023 – 2025 · Not completed`
+
+Focused on mathematical modeling, system analysis and probability calculations.
+
+### IT-Fachkraft für Software Engineering
+**WBS Coding School — Berlin**  
+`Nov 2025 – Aug 2026`
+
+Full-stack software engineering with React, Next.js, TypeScript, Node.js, C#, ASP.NET Core, REST APIs, databases, testing and Docker.
+
+---
+
+# 💼 Professional Background
+
+### System Analyst & Engineering Consultant
+`2011 – 2023`
+
+Before transitioning into software engineering, I spent more than a decade working with complex engineering systems, technical requirements, mathematical modeling and data analysis.
+
+This background strengthened my analytical thinking, structured problem-solving and ability to understand complex systems — skills I now apply to software architecture and development.
+
+---
+
+<div align="center">
+
+### Let's build something useful.
+
+**Open to Junior Software Engineer and Full-Stack Developer opportunities.**
+
+[GitHub](https://github.com/masihcodes) • [Email](mailto:masih.deutsch@gmail.com)
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=masihcodes.visitor-badge&left_text=visitors&logo=github)
 
 </div>
